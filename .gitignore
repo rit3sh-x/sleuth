@@ -1,0 +1,9 @@
+node_modules/
+.cloudflare/
+*.tsbuildinfo
+
+# Settings and secrets
+.env*
+!.env.example
+.dev.vars*
+*.pem

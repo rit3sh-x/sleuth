@@ -1,0 +1,5 @@
+allowBuilds:
+  esbuild: false
+  workerd: true
+minimumReleaseAge: 4320
+verifyDepsBeforeRun: error
